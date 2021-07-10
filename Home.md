@@ -1,7 +1,7 @@
 <h1>Mr_Chibi's MMO World Generation</h1>
 <ul>
 <li>Mr_Chibi'sMMO World Genation is a minecraft datapack!</li>
-<li>It's Single / Multiplayer Friendly!</;i>
+<li>It's Single / Multiplayer Friendly!</li>
 </ul>
 
 <h3>What Unique Features does pack offer?</h3>
